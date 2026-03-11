@@ -31,5 +31,5 @@ Clone & run locally:
 ```sh
 git clone https://github.com/Amanrathi07/BeMyVal.git
 cd BeMyVal
-npm install
-npm run dev
+bun install
+bun run dev
